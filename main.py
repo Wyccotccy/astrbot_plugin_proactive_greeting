@@ -57,7 +57,7 @@ HEARTFLOW_RULES = (
 )
 
 
-@register(PLUGIN_NAME, "dsh-user", "子模型驱动的主动陪伴：会话总结 + 心流计划 + 定时主动私聊 + DeepSeek联网搜索 + 退避 + 吃醋 + WebUI面板", PLUGIN_VERSION)
+@register(PLUGIN_NAME, "Wyccotccy", "子模型驱动的主动陪伴：会话总结 + 心流计划 + 定时主动私聊 + DeepSeek联网搜索 + 退避 + 吃醋 + WebUI面板", PLUGIN_VERSION)
 class ProactiveGreetingPlugin(Star):
     def __init__(self, context: Context, config: AstrBotConfig):
         super().__init__(context)
