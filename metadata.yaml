@@ -1,0 +1,8 @@
+name: astrbot_plugin_proactive_greeting
+display_name: 主动陪伴
+desc: 独立子模型驱动的主动陪伴：聊天停止后自动总结会话（保留50条），主AI可通过心流工具安排未来主动消息（对用户保密），触发时注入当前人格+最近20条上下文+DeepSeek联网搜索现场生成文案；早/中/晚随机时辰定时问候；防撞硬校验（时段不重叠/相同消息2小时禁设/每人最多3条/窗口≥10分钟）；正在聊天不打扰；连续无回复退避；回归吃醋；带 WebUI 管理面板。
+short_desc: 心流计划 + 联网搜索 + 定时主动私聊 + WebUI 面板
+version: v2.5.8
+author: dsh-user
+repo: "https://github.com/Wyccotccy/astrbot_plugin_proactive_greeting"
+astrbot_version: ">=4.24,<5"

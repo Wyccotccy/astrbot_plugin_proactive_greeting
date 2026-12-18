@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>主动陪伴</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="logo">陪</span>
+      <div>
+        <h1>主动陪伴</h1>
+        <span class="sub" id="stat-line">加载中…</span>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="search-btn" class="btn ghost">搜索测试</button>
+      <button id="refresh-btn" class="btn primary">刷新</button>
+    </div>
+  </div>
+  <div class="token-strip" id="token-strip"></div>
+</header>
+
+<main class="wrap">
+  <div id="master-warning" class="banner warn hidden">插件总开关处于关闭状态</div>
+  <div id="search-panel" class="card search-panel hidden">
+    <div class="search-row">
+      <input id="search-input" placeholder="输入关键词，测试搜索 API" />
+      <button id="search-go" class="btn primary">搜索</button>
+      <button id="search-close" class="btn ghost">收起</button>
+    </div>
+    <pre id="search-result" class="search-result hidden"></pre>
+  </div>
+
+  <div class="list-head">
+    <span>用户列表</span><span class="list-tip">点击查看详情</span>
+  </div>
+  <div id="users" class="user-list"></div>
+  <div id="empty" class="empty hidden">
+    <div class="empty-mark">—</div>
+    暂无用户记录，等有人私聊机器人后会出现
+  </div>
+</main>
+
+<div id="drawer-mask" class="drawer-mask hidden"></div>
+<aside id="drawer" class="drawer hidden">
+  <div class="drawer-head">
+    <button id="drawer-close" class="btn ghost icon-btn">‹</button>
+    <div id="drawer-title" class="drawer-title"></div>
+  </div>
+  <div id="drawer-body" class="drawer-body"></div>
+</aside>
+
+<div id="toast-box"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
